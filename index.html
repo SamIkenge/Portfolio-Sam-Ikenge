@@ -1,0 +1,687 @@
+<!DOCTYPE <html lang="fr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <meta
+      name="description"
+      content="Portfolio professionnel de Samuel Ikenge, étudiant en BTS SIO option SLAM à Amiens : profil, parcours, compétences, projets, veille technologique et certification pour l'épreuve E4."
+    />
+    <title>Portfolio - Samuel Ikenge - BTS SIO SLAM</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css" media="screen" />
+    <link rel="stylesheet" href="css/print.css" media="print" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="site-header" id="top">
+      <nav class="navbar" aria-label="Navigation principale">
+        <a href="#accueil" class="navbar__brand">
+          <span class="navbar__logo">SI</span>
+          <span class="navbar__title">
+            Samuel Ikenge
+            <span class="navbar__subtitle">BTS SIO SLAM</span>
+          </span>
+        </a>
+
+        <button
+          class="navbar__toggle"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+          aria-controls="navbar-menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="navbar__menu" id="navbar-menu">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#parcours">Parcours</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#veille">Veille technologique</a></li>
+          <li><a href="#certification">Certification</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button
+          class="theme-switch"
+          type="button"
+          aria-label="Changer de thème (clair / sombre)"
+        >
+          <span class="theme-switch__icon" aria-hidden="true">
+            <i class="fa-solid fa-moon theme-switch__icon--moon"></i>
+            <i class="fa-solid fa-sun theme-switch__icon--sun"></i>
+          </span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 1. Accueil -->
+      <section id="accueil" class="section hero">
+        <div class="container hero__grid">
+          <div class="hero__content" data-animate="fade-up">
+            <p class="hero__badge">
+              <span class="hero__badge-dot"></span>
+              BTS SIO option SLAM – 2ème année
+            </p>
+            <h1 class="hero__title">
+              Samuel<br />
+              Ikenge
+            </h1>
+            <p class="hero__subtitle">
+              Je conçois des applications fiables et structurées en BTS SIO SLAM
+              au Lycée Edouard Gand, avec une attention particulière aux projets
+              liés à la santé, à l’environnement et à l’intelligence artificielle.
+            </p>
+            <div class="hero__actions">
+              <a href="#projets" class="btn btn--primary">
+                <i class="fa-solid fa-code"></i>
+                Voir mes projets
+              </a>
+              <a
+                href="assets/CV_Samuel_Ikenge.pdf"
+                class="btn btn--ghost"
+                target="_blank"
+                rel="noopener"
+              >
+                <i class="fa-solid fa-file-arrow-down"></i>
+                Télécharger mon CV
+              </a>
+            </div>
+            <div class="hero__meta">
+              <span><i class="fa-solid fa-location-dot"></i> Amiens</span>
+              <span><i class="fa-solid fa-building-columns"></i> Lycée Edouard Gand</span>
+              
+            </div>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true" data-animate="fade-left">
+            <div class="hero__avatar">
+              <div class="hero__avatar-inner">
+                <span>Photo<br />professionnelle</span>
+              </div>
+            </div>
+            <div class="hero__pill hero__pill--github">
+              <i class="fa-brands fa-github"></i>
+              <span>@SamIkenge</span>
+            </div>
+            <div class="hero__pill hero__pill--skill">
+              <i class="fa-solid fa-code"></i>
+              <span>PHP · JS · Python</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Profil -->
+      <section id="profil" class="section">
+        <div class="container section__header" data-animate="fade-up">
+          <h2>Profil</h2>
+          <p>Qui je suis et ce que je recherche en tant que développeur.</p>
+        </div>
+
+        <div class="container grid-3">
+          <article class="card" data-animate="fade-right">
+            <h3>À propos de moi</h3>
+            <p>
+              Après une première année en Licence d’Histoire, j’ai choisi de me réorienter
+              vers l’informatique afin d’évoluer dans un domaine plus créatif, technique
+              et tourné vers l’innovation.
+            </p>
+            <p>
+              En BTS SIO option SLAM, j’apprends à analyser un besoin, concevoir une
+              solution, développer, tester et documenter des applications au plus proche
+              des attentes des utilisateurs.
+            </p>
+          </article>
+
+          <article class="card" data-animate="fade-up">
+            <h3>Qualités humaines</h3>
+            <ul class="tag-list tag-list--wrap">
+              <li>Rigueur &amp; sens du détail</li>
+              <li>Esprit d’analyse</li>
+              <li>Autonomie &amp; curiosité</li>
+              <li>Esprit d’équipe</li>
+              <li>Communication avec les utilisateurs</li>
+            </ul>
+          </article>
+
+          <article class="card" data-animate="fade-left">
+            <h3>Vision &amp; intérêts</h3>
+            <p>
+              Je m’intéresse particulièrement à l’intelligence artificielle et à son
+              impact sur la santé, l’environnement et l’organisation du travail.
+            </p>
+            <p>
+              Mon objectif est de devenir développeur logiciel puis d’évoluer vers des
+              projets intégrant l’IA, tout en gardant une approche responsable et centrée
+              sur l’humain.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3. Parcours -->
+      <section id="parcours" class="section section--alt">
+        <div class="container section__header" data-animate="fade-up">
+          <h2>Parcours</h2>
+          <p>Une transition progressive vers le développement d’applications.</p>
+        </div>
+
+        <div class="container">
+          <div class="timeline" data-animate="fade-up">
+            <article class="timeline__item">
+              <div class="timeline__icon">
+                <i class="fa-solid fa-book-open-reader"></i>
+              </div>
+              <div class="timeline__content card card--subtle">
+                <div class="timeline__meta">
+                  <span class="timeline__year">2022</span>
+                  <span class="timeline__label">Licence d’Histoire – 1ère année</span>
+                </div>
+                <p class="timeline__subtitle">Université · Parcours Histoire</p>
+                <ul class="timeline__list">
+                  <li><strong>Compétences :</strong> analyse de documents, rédaction,
+                    esprit critique.</li>
+                  <li><strong>Évolution :</strong> envie de travailler dans un domaine
+                    plus technique, lié au numérique et à l’impact concret des projets.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline__item">
+              <div class="timeline__icon">
+                <i class="fa-solid fa-laptop-code"></i>
+              </div>
+              <div class="timeline__content card card--subtle">
+                <div class="timeline__meta">
+                  <span class="timeline__year">2023</span>
+                  <span class="timeline__label">BTS SIO SLAM – 1ère année</span>
+                </div>
+                <p class="timeline__subtitle">Lycée Edouard Gand – Amiens</p>
+                <ul class="timeline__list">
+                  <li><strong>Compétences :</strong> bases de la programmation (PHP,
+                    HTML/CSS, SQL), conception de bases de données, travail en mode projet.</li>
+                  <li><strong>Évolution :</strong> confirmation de mon intérêt pour le
+                    développement d’applications au service des utilisateurs.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline__item">
+              <div class="timeline__icon">
+                <i class="fa-solid fa-diagram-project"></i>
+              </div>
+              <div class="timeline__content card card--subtle">
+                <div class="timeline__meta">
+                  <span class="timeline__year">2024</span>
+                  <span class="timeline__label">BTS SIO SLAM – 2ème année</span>
+                </div>
+                <p class="timeline__subtitle">Approfondissement &amp; professionnalisation</p>
+                <ul class="timeline__list">
+                  <li><strong>Compétences :</strong> développement complet d’applications
+                    (front / back), sécurité, documentation, préparation de l’épreuve E4.</li>
+                  <li><strong>Évolution :</strong> projet professionnel clair : devenir
+                    développeur d’applications utiles et responsables, puis évoluer vers l’IA.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Compétences -->
+      <section id="competences" class="section">
+        <div class="container section__header" data-animate="fade-up">
+          <h2>Compétences</h2>
+          <p>Un socle technique et méthodologique en lien avec le BTS SIO SLAM.</p>
+        </div>
+
+        <div class="container grid-3">
+          <article class="card" data-animate="fade-right">
+            <h3>Langages</h3>
+            <div class="skill">
+              <div class="skill__label">
+                <span>HTML / CSS</span><span>Avancé</span>
+              </div>
+              <div class="skill__bar" data-skill="90">
+                <span class="skill__progress"></span>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill__label">
+                <span>JavaScript</span><span>Intermédiaire</span>
+              </div>
+              <div class="skill__bar" data-skill="75">
+                <span class="skill__progress"></span>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill__label">
+                <span>PHP / SQL</span><span>Intermédiaire</span>
+              </div>
+              <div class="skill__bar" data-skill="80">
+                <span class="skill__progress"></span>
+              </div>
+            </div>
+            <div class="skill">
+              <div class="skill__label">
+                <span>Python</span><span>En progression</span>
+              </div>
+              <div class="skill__bar" data-skill="65">
+                <span class="skill__progress"></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-animate="fade-up">
+            <h3>Outils &amp; environnements</h3>
+            <ul class="icon-list">
+              <li><i class="fa-brands fa-git-alt"></i><span>Git / GitHub</span></li>
+              <li><i class="fa-solid fa-database"></i><span>MySQL</span></li>
+              <li><i class="fa-solid fa-code"></i><span>VS Code</span></li>
+              <li><i class="fa-solid fa-server"></i><span>XAMPP</span></li>
+              <li><i class="fa-brands fa-windows"></i><span>Windows &amp; Linux</span></li>
+            </ul>
+          </article>
+
+          <article class="card" data-animate="fade-left">
+            <h3>Méthodologie</h3>
+            <ul class="icon-list">
+              <li><i class="fa-solid fa-diagram-project"></i><span>Travail en mode projet</span></li>
+              <li><i class="fa-solid fa-users"></i><span>Notions d’agilité (Scrum, Kanban)</span></li>
+              <li><i class="fa-solid fa-file-lines"></i><span>Documentation technique</span></li>
+              <li><i class="fa-solid fa-code-branch"></i><span>Gestion de versions Git</span></li>
+              <li><i class="fa-solid fa-check-double"></i><span>Tests fonctionnels de base</span></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. Veille technologique -->
+      <section id="veille" class="section section--alt">
+        <div class="container section__header" data-animate="fade-up">
+          <h2>Veille technologique – Intelligence Artificielle</h2>
+          <p>Une veille structurée pour suivre l’évolution de l’IA et ses usages.</p>
+        </div>
+
+        <div class="container grid-3">
+          <article class="card" data-animate="fade-right">
+            <h3>Définition &amp; enjeux</h3>
+            <p>
+              L’intelligence artificielle regroupe un ensemble de techniques permettant aux
+              machines de reproduire certaines capacités humaines : compréhension du langage,
+              reconnaissance d’images, prise de décision, recommandation, etc.
+            </p>
+            <p>
+              Elle est stratégique pour les organisations qui souhaitent automatiser,
+              mieux analyser leurs données et offrir de nouvelles expériences aux utilisateurs.
+            </p>
+          </article>
+
+          <article class="card" data-animate="fade-up">
+            <h3>Outils de veille</h3>
+            <ul class="tag-list tag-list--wrap">
+              <li>Feedly</li>
+              <li>Google Alerts</li>
+              <li>GitHub (projets IA)</li>
+              <li>YouTube (chaînes tech)</li>
+              <li>Blogs &amp; docs officielles</li>
+            </ul>
+            <p>
+              Je consulte régulièrement ces sources pour suivre l’évolution des modèles
+              d’IA, des bonnes pratiques et des impacts métiers.
+            </p>
+          </article>
+
+          <article class="card" data-animate="fade-left">
+            <h3>Impact sur le métier de développeur</h3>
+            <p>
+              Le développeur doit désormais savoir intégrer des services d’IA, sécuriser
+              les données, expliquer le fonctionnement des algorithmes et garder un regard
+              critique sur leurs résultats.
+            </p>
+            <p>
+              L’IA est un outil d’assistance puissant, mais elle ne remplace ni la
+              compréhension du besoin, ni la conception logicielle, ni la responsabilité
+              du développeur.
+            </p>
+          </article>
+        </div>
+
+        <div class="container" data-animate="fade-up">
+          <article class="card card--highlight veille__article">
+            <h3>Exemple d’article analysé</h3>
+            <p>
+              Article fictif : <em>« Les usages de l’IA générative dans les PME »</em>.
+            </p>
+            <ul>
+              <li><strong>Résumé :</strong> l’article décrit comment des petites
+                entreprises utilisent l’IA pour générer du contenu, assister le
+                support client et automatiser des tâches administratives.</li>
+              <li><strong>Points clés :</strong> importance des données, gestion des
+                biais, transparence des modèles, validation humaine des résultats.</li>
+              <li><strong>Pour le développeur :</strong> montée en compétences sur les
+                API d’IA, la sécurité des données et les limites éthiques.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 6. Certification / E4 -->
+      <section id="certification" class="section">
+        <div class="container section__header" data-animate="fade-up">
+          <h2>Certification &amp; Épreuve E4</h2>
+          <p>
+            Tableau de synthèse des situations professionnelles mobilisées pour l’épreuve E4.
+          </p>
+        </div>
+
+        <div class="container" data-animate="fade-up">
+          <div class="table-wrapper">
+            <table class="synthesis-table">
+              <thead>
+                <tr>
+                  <th>Projet</th>
+                  <th>Situation professionnelle</th>
+                  <th>Compétences BTS SIO</th>
+                  <th>Outils / Technologies</th>
+                  <th>Résultats obtenus</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Application de gestion scolaire</td>
+                  <td>
+                    Mise en place d’une application web interne pour gérer les
+                    élèves, classes et notes.
+                  </td>
+                  <td>
+                    C1, C3, C4, C5, C6<br />
+                    Gestion du SI, développement applicatif, travail en mode
+                    projet, mise à disposition d’un service applicatif.
+                  </td>
+                  <td>PHP, MySQL, HTML/CSS, XAMPP, Git/GitHub</td>
+                  <td>
+                    Application fonctionnelle en environnement de test,
+                    base de données structurée, documentation et guide utilisateur.
+                  </td>
+                </tr>
+                <tr>
+                  <td>Site vitrine responsive</td>
+                  <td>
+                    Création d’un site public de présentation pour une petite
+                    entreprise fictive.
+                  </td>
+                  <td>
+                    C3, C4, C5, C6<br />
+                    Présence en ligne, maquettage, intégration, optimisation SEO.
+                  </td>
+                  <td>HTML, CSS, JavaScript, outils de test navigateur</td>
+                  <td>
+                    Site responsive, structure optimisée pour le référencement,
+                    bonnes performances et accessibilité renforcée.
+                  </td>
+                </tr>
+                <tr>
+                  <td>Mini projet IA en Python</td>
+                  <td>
+                    Réalisation d’un script de classification / chatbot simple
+                    pour explorer l’IA.
+                  </td>
+                  <td>
+                    C1, C4, C6<br />
+                    Scripts Python, expérimentation, veille technologique et
+                    auto-formation.
+                  </td>
+                  <td>Python, bibliothèques standard</td>
+                  <td>
+                    Script fonctionnel, code structuré et documenté,
+                    première expérience concrète en IA.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Projets -->
+      <section id="projets" class="section section--alt">
+        <div class="container section__header" data-animate="fade-up">
+          <h2>Projets</h2>
+          <p>Quelques situations professionnelles significatives réalisées en BTS SIO SLAM.</p>
+        </div>
+
+        <div class="container projects__grid">
+          <!-- Projet 1 -->
+          <article class="card project" data-animate="fade-right">
+            <div class="project__header">
+              <div>
+                <h3>Application de gestion scolaire</h3>
+                <p class="project__subtitle">
+                  <i class="fa-solid fa-database"></i>
+                  PHP · MySQL · CRUD complet · Authentification
+                </p>
+              </div>
+              <span class="project__tag">PPE / Projet encadré</span>
+            </div>
+            <p class="project__excerpt">
+              Application web interne permettant de gérer les élèves, classes et notes
+              via une interface sécurisée et simple d’utilisation.
+            </p>
+            <div class="project__meta">
+              <span><i class="fa-solid fa-shield-halved"></i> Système d’authentification</span>
+              <span><i class="fa-solid fa-list-check"></i> CRUD complet</span>
+            </div>
+            <a
+              href="https://github.com/SamIkenge"
+              class="project__link"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fa-brands fa-github"></i> Voir le dépôt GitHub (exemple)
+            </a>
+          </article>
+
+          <!-- Projet 2 -->
+          <article class="card project" data-animate="fade-up">
+            <div class="project__header">
+              <div>
+                <h3>Site vitrine responsive</h3>
+                <p class="project__subtitle">
+                  <i class="fa-solid fa-globe"></i>
+                  HTML · CSS · JavaScript · SEO
+                </p>
+              </div>
+              <span class="project__tag">Projet personnel</span>
+            </div>
+            <p class="project__excerpt">
+              Site one-page moderne pour une petite entreprise fictive, optimisé
+              pour le mobile, le référencement naturel et la performance.
+            </p>
+            <div class="project__meta">
+              <span><i class="fa-solid fa-mobile-screen"></i> Design responsive</span>
+              <span><i class="fa-solid fa-chart-line"></i> Optimisation SEO</span>
+            </div>
+            <a
+              href="https://github.com/SamIkenge"
+              class="project__link"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fa-brands fa-github"></i> Voir le dépôt GitHub (exemple)
+            </a>
+          </article>
+
+          <!-- Projet 3 -->
+          <article class="card project" data-animate="fade-left">
+            <div class="project__header">
+              <div>
+                <h3>Mini projet IA en Python</h3>
+                <p class="project__subtitle">
+                  <i class="fa-solid fa-robot"></i>
+                  Python · IA · Classification / Chatbot
+                </p>
+              </div>
+              <span class="project__tag">Projet personnel</span>
+            </div>
+            <p class="project__excerpt">
+              Script Python simulant un chatbot simple ou un petit système de
+              classification afin d’expérimenter les bases de l’IA.
+            </p>
+            <div class="project__meta">
+              <span><i class="fa-solid fa-terminal"></i> Exécution en ligne de commande</span>
+              <span><i class="fa-solid fa-brain"></i> Logique de décision simple</span>
+            </div>
+            <a
+              href="https://github.com/SamIkenge"
+              class="project__link"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fa-brands fa-github"></i> Voir le dépôt GitHub (exemple)
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- 8. Contact -->
+      <section id="contact" class="section">
+        <div class="container section__header" data-animate="fade-up">
+          <h2>Contact</h2>
+          <p>Discutons de vos projets ou d’une opportunité de stage / alternance.</p>
+        </div>
+
+        <div class="container contact__grid">
+          <article class="card" data-animate="fade-right">
+            <h3>Informations</h3>
+            <ul class="contact__info">
+              <li>
+                <i class="fa-solid fa-user"></i>
+                <span>Ikenge Samuel</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Amiens</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:samueljikenge@hotmail.com">
+                  samueljikenge@hotmail.com
+                </a>
+              </li>
+              <li>
+                <i class="fa-brands fa-github"></i>
+                <a href="https://github.com/SamIkenge" target="_blank" rel="noopener">
+                  github.com/SamIkenge
+                </a>
+              </li>
+              <li>
+                <i class="fa-brands fa-linkedin"></i>
+                <a
+                  href="https://www.linkedin.com"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Profil LinkedIn de Samuel Ikenge (lien à personnaliser)"
+                >
+                  LinkedIn (à compléter)
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="card" data-animate="fade-left">
+            <h3>Formulaire de contact</h3>
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="name">Nom complet</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  autocomplete="name"
+                  required
+                  aria-required="true"
+                />
+                <p class="form-error" aria-live="polite"></p>
+              </div>
+              <div class="form-group">
+                <label for="email">Adresse e-mail</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                  aria-required="true"
+                />
+                <p class="form-error" aria-live="polite"></p>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  required
+                  aria-required="true"
+                ></textarea>
+                <p class="form-error" aria-live="polite"></p>
+              </div>
+              <button type="submit" class="btn btn--primary">
+                <i class="fa-solid fa-paper-plane"></i>
+                Envoyer
+              </button>
+              <p id="form-success" class="form-success" aria-live="polite"></p>
+            </form>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bouton retour en haut -->
+    <button
+      class="scroll-top"
+      type="button"
+      aria-label="Revenir en haut de la page"
+    >
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container site-footer__content">
+        <p>
+          Portfolio de <strong>Ikenge Samuel</strong> · BTS SIO option SLAM ·
+          Lycée Edouard Gand
+        </p>
+        <p class="site-footer__note">
+          Réalisé dans le cadre de l’épreuve E4 – Conception et développement d’applications.
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
